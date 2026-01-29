@@ -1,0 +1,9 @@
+
+{
+  "name": "Yennda Tech - Deep Tech Software Factory",
+  "description": "Elite software factory for the Yennda Group, specialized in deep tech, core systems, and high-performance software engineering.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
